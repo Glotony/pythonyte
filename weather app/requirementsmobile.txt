@@ -1,0 +1,19 @@
+# mobile framework (python mobile = kivy)
+kivy
+
+# app utilities
+pydantic
+python-dotenv
+requests
+loguru
+
+# android build tool
+buildozer
+
+# dev tools
+ruff
+black
+isort
+pytest
+pytest-cov
+mypy

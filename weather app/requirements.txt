@@ -1,0 +1,20 @@
+# GUI
+PySide6
+
+# app utilities
+pydantic
+python-dotenv
+requests
+rich
+loguru
+
+# desktop executable build
+pyinstaller
+
+# dev tools (kept inside same file since you want only 2)
+ruff
+black
+isort
+pytest
+pytest-cov
+mypy
