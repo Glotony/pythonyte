@@ -1,0 +1,19 @@
+fix imports -------- fixed
+
+shutil → moves files (shutil.move)
+hashlib → creates file hashes (MD5) for duplicate detection
+logging → writes errors/info into App.log
+os.path → (you imported it but don’t actually use it)
+Path → modern way to handle file paths (better than strings)
+datetime → used for sorting files by date
+tkinter → GUI system
+filedialog → open folder picker window
+messagebox → popup messages (error/success)
+ttk → styled GUI widgets
+
+Read file in chunks → compute hash
+Check hash against known hashes → detect duplicates
+Decide destination folder (type, date, size)
+Move the file to the correct folder
+
+1mb data at time
